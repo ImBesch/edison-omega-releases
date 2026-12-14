@@ -1,6 +1,16 @@
 # Edison Deckpool
 
-Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle aus 59 Decks in den Gruppen Competitive, Rogue, Casual und Custom deinen eigenen Zufallspool zusammen.
+Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
+
+> **In Entwicklung · Version 1.1.0**
+>
+> Alle 59 Decks sind spielbar. **Nur für die 11 Competitive-Decks ist die KI bereits weitgehend ausgebaut.** Für die ersten Trainingsduelle empfehlen wir die vorausgewählte Gruppe Competitive.
+
+| Gruppe | Decks | Stand der KI |
+|---|---:|---|
+| Competitive | 11 | Eigene Strategien pro Deck. Die KI vergleicht mehrere Spielzüge und berücksichtigt mögliche Unterbrechungen. Auch hier sind Fehlentscheidungen möglich. |
+| Rogue und Casual | 20 + 24 | Die allgemeine KI beherrscht bisher nur einen Teil der deckspezifischen Effekte und Kombos. |
+| Custom | 4 | Gadgets, Stun, Blackwing und Lightsworn haben eigene, separat optimierte Strategien. Die neue Tiefensuche ist auf Competitive beschränkt. |
 
 **[Aktuellen Windows-Installer herunterladen](https://github.com/ImBesch/edison-omega-releases/releases/latest/download/Edison-Deckpool-Setup-x64.exe)** · [Versionshinweise und SHA256SUMS.txt](https://github.com/ImBesch/edison-omega-releases/releases/latest)
 
