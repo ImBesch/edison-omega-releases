@@ -2,7 +2,7 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **In Entwicklung · Version 1.1.0**
+> **In Entwicklung · Version 1.2.0**
 >
 > Alle 59 Decks sind spielbar. **Nur für die 11 Competitive-Decks ist die KI bereits weitgehend ausgebaut.** Für die ersten Trainingsduelle empfehlen wir die vorausgewählte Gruppe Competitive.
 
@@ -20,6 +20,14 @@ Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufall
 2. Starte **Edison Deckpool** im Startmenü. Die elf Competitive-Decks sind vorausgewählt. Klicke einzelne Decks oder ganze Gruppen an. Die Auswahl wird lokal gespeichert.
 3. Richte in Omega unter **Local → Host** ein Edison-Duell mit Master Rule 1 und Single ein. Wähle dein Deck und füge über **AI_Custom → Add Bot** einen Platz hinzu.
 4. Klicke im Deckpool auf **Zufallsbot starten**. Sobald **Verbunden** erscheint, wähle in Omega **Ready Up**. Lass das Fenster während des Duells geöffnet.
+
+## Neu in 1.2.0
+
+Die elf Competitive-Bots berücksichtigen mehr Folgezüge, die Materialwahl und mögliche Unterbrechungen. Neben jeder Gruppe steht der Entwicklungsstand der KI. Ein Klick auf die Versionsnummer zeigt die Änderungen an.
+
+Mit **Protokoll** kannst du vor dem Start die lokale Aufzeichnung einschalten. **Zug markieren** merkt sich die letzte gemeldete Botentscheidung mit Zugnummer und Uhrzeit. Unter **Ordner öffnen** findest du das Protokoll und die zugehörigen Markierungen. Die Dateien können das Botdeck auch bei verborgenem Gegner verraten. Die Aufzeichnung ist standardmäßig aus. Es werden keine Protokolle hochgeladen.
+
+Für diese Version wurden die elf Competitive-Profile und Deckcodes offline geprüft. Ein neuer Test im Omega-Client steht noch aus.
 
 ## Aktualisierungen
 
