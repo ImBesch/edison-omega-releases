@@ -2,15 +2,15 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **In Entwicklung · Version 1.3.0**
+> **Version 1.4.0**
 >
-> Alle 59 Decks sind spielbar. Die 20 Decks unter Rogue haben jetzt eigene KI-Profile. Für die ersten Trainingsduelle empfehlen wir die vorausgewählte Gruppe Competitive.
+> Alle 59 Decks sind spielbar. Alle 24 Casual-Decks haben jetzt eigene KI-Profile. Bei elf davon kannst du die Deckliste wählen. Für die ersten Trainingsduelle empfehlen wir die vorausgewählte Gruppe Competitive.
 
 | Gruppe | Decks | Stand der KI |
 |---|---:|---|
 | Competitive | 11 | Eigene Strategien pro Deck. Die KI vergleicht mehrere Spielzüge und berücksichtigt mögliche Unterbrechungen. Auch hier sind Fehlentscheidungen möglich. |
 | Rogue | 20 | Alle zehn Rogue- und zehn Contender-Decks nutzen eigene Strategien für Kombos, Zielwahl und Reaktionen. |
-| Casual | 24 | Die allgemeine KI beherrscht bisher nur einen Teil der deckspezifischen Effekte und Kombos. |
+| Casual | 24 | Auf Fortgeschritten mit Kombos spielt jedes Deck mit einer eigenen Strategie. Alle Originallisten bleiben verfügbar. |
 | Custom | 4 | Gadgets, Stun, Blackwing und Lightsworn haben eigene, separat optimierte Strategien. Die neue Tiefensuche ist auf Competitive beschränkt. |
 
 **[Aktuellen Windows-Installer herunterladen](https://github.com/ImBesch/edison-omega-releases/releases/latest/download/Edison-Deckpool-Setup-x64.exe)** · [Versionshinweise und SHA256SUMS.txt](https://github.com/ImBesch/edison-omega-releases/releases/latest)
@@ -22,11 +22,13 @@ Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufall
 3. Richte in Omega unter **Local → Host** ein Edison-Duell mit Master Rule 1 und Single ein. Wähle dein Deck und füge über **AI_Custom → Add Bot** einen Platz hinzu.
 4. Klicke im Deckpool auf **Zufallsbot starten**. Sobald **Verbunden** erscheint, wähle in Omega **Ready Up**. Lass das Fenster während des Duells geöffnet.
 
-## Neu in 1.3.0
+## Casual-Listen in 1.4.0
 
-- Unter **Rogue** findest du alle 20 Decks mit dem Hinweis **Eigenes KI-Profil**. Du kannst sie wie bisher einzeln auswählen oder der ganzen Gruppe mit **Alle** einen Platz in deinem Pool geben.
-- Sechs Decks spielen mit angepassten Listen. Die [Versionshinweise](https://github.com/ImBesch/edison-omega-releases/releases/tag/v1.3.0) zeigen die Kartenwechsel für Fish OTK, Gladiator Beast, Hero Beat, Quickdraw Plant, Gemini und TeleDAD.
-- Deine Auswahl und vorhandene Partien bleiben beim Update erhalten. Ein Klick auf die **Versionsnummer** öffnet den offline durchsuchbaren Changelog.
+Unter **Vorgabe für Casual** wählst du **Original** oder **Optimiert, sofern verfügbar**. Neuinstallationen bevorzugen optimierte Listen. Beim Update bleibt ohne gespeicherte Vorgabe die Originalliste aktiv. Deine bisherige Deckauswahl und deine Partien bleiben erhalten.
+
+Du kannst zum Beispiel für die ganze Gruppe **Original** wählen und nur bei Crystal Beast **Optimiert** einstellen. Mit **Automatisch** folgt das Deck wieder der Gruppenvorgabe. Unter dem Decknamen siehst du die Liste für den nächsten Start. Jedes Deck zählt bei der Auslosung einmal.
+
+Für [elf Decks gibt es je einen Kartentausch](https://github.com/ImBesch/edison-omega-releases/releases/tag/v1.4.0). Die übrigen 13 Casual-Decks nutzen immer die Originalliste.
 
 ## Entscheidungen markieren
 
