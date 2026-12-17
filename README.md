@@ -2,9 +2,19 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.4.1**
+> **Version 1.5.0**
 >
-> Alle 59 Decks sind spielbar. Die 24 Casual-Decks wählst du direkt mit einem Haken aus. Für die ersten Trainingsduelle empfehlen wir die vorausgewählte Gruppe Competitive.
+> Wähle im Deckpool unter **Format** zwischen **Edison** und **Tengu**. Beide Formate speichern ihre Deckauswahl und Protokolle getrennt. Deine bisherigen Edison-Einstellungen bleiben erhalten.
+
+## Tengu · 34 Decks
+
+Zehn Competitive-Decks sind in Feinabstimmung. Zehn Rogue-, zehn Casual- und vier Custom-Decks sind mit ihrer Basis-KI spielbar.
+
+Wähle **Tengu** im Deckpool und markiere mindestens ein Deck. Erstelle in Omega unter **Local → Host** einen Raum mit **TenguPlant**, **Master Rule 2**, **Single**, 8.000 LP und fünf Startkarten. Füge über **AI_Custom → Add Bot** einen Platz hinzu. Klicke im Deckpool auf **Zufallsbot starten** und nach dem Verbinden in Omega auf **Ready Up**.
+
+Prüfe die Raumeinstellungen selbst. Der Bot kann sie nicht vollständig erkennen. Die KI wird weiter abgestimmt. In einzelnen Omega-Partien griff ein anderes Monster an als von der KI ausgewählt. Auch der Kontrollwechsel eines Monsters ist noch nicht abschließend geprüft.
+
+## Edison · 59 Decks
 
 | Gruppe | Decks | Stand der KI |
 |---|---:|---|
@@ -15,14 +25,14 @@ Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufall
 
 **[Aktuellen Windows-Installer herunterladen](https://github.com/ImBesch/edison-omega-releases/releases/latest/download/Edison-Deckpool-Setup-x64.exe)** · [Versionshinweise und SHA256SUMS.txt](https://github.com/ImBesch/edison-omega-releases/releases/latest)
 
-## Erste Partie
+## Erste Edison-Partie
 
 1. Installiere YGO Omega separat. Öffne anschließend **Edison-Deckpool-Setup-x64.exe**. Die benötigte .NET-Desktop-Laufzeit ist enthalten.
 2. Starte **Edison Deckpool** im Startmenü. Die elf Competitive-Decks sind vorausgewählt. Klicke einzelne Decks oder ganze Gruppen an. Die Auswahl wird lokal gespeichert.
 3. Richte in Omega unter **Local → Host** ein Edison-Duell mit Master Rule 1 und Single ein. Wähle dein Deck und füge über **AI_Custom → Add Bot** einen Platz hinzu.
 4. Klicke im Deckpool auf **Zufallsbot starten**. Sobald **Verbunden** erscheint, wähle in Omega **Ready Up**. Lass das Fenster während des Duells geöffnet.
 
-## Casual-Decks auswählen
+## Edison-Casual-Decks auswählen
 
 Klicke ein Deck an, um es in deinen Pool aufzunehmen. Ein zweiter Klick entfernt es wieder. Mit **Alle** und **Keine** neben der Überschrift wählst du die ganze Gruppe an oder ab.
 
