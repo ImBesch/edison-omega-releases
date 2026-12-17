@@ -2,7 +2,7 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.5.2** · Wenn du vor dem Duell das gezogene Deck abwählst, lost der Deckpool neu.
+> **Version 1.5.3** · Alle 34 Tengu-Decks auf Stufe 3 wägen Angriffe, weitere Beschwörungen und Reserven für den nächsten Zug ab.
 
 ## Decklisten und Botwechsel
 
@@ -16,7 +16,7 @@ Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen
 
 ## Tengu · 34 Decks
 
-Zehn Competitive-Decks sind in Feinabstimmung. Zehn Rogue-, zehn Casual- und vier Custom-Decks sind mit ihrer Basis-KI spielbar.
+Alle 34 Decks nutzen die gemeinsame Zugbewertung. Die zehn Competitive-Decks sind in Feinabstimmung. Die deckeigenen Strategien der zehn Rogue-, zehn Casual- und vier Custom-Decks sind auf dem Basisstand.
 
 Wähle **Tengu** im Deckpool und markiere mindestens ein Deck. Erstelle in Omega unter **Local → Host** einen Raum mit **TenguPlant**, **Master Rule 2**, **Single**, 8.000 LP und fünf Startkarten. Füge über **AI_Custom → Add Bot** einen Platz hinzu. Klicke im Deckpool auf **Zufallsbot starten** und nach dem Verbinden in Omega auf **Ready Up**.
 
