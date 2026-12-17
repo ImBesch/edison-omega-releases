@@ -2,9 +2,13 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.5.0**
->
-> Wähle im Deckpool unter **Format** zwischen **Edison** und **Tengu**. Beide Formate speichern ihre Deckauswahl und Protokolle getrennt. Deine bisherigen Edison-Einstellungen bleiben erhalten.
+> **Version 1.5.1** · Über **Liste** kannst du jedes der 93 Botdecks ansehen, ohne die Auswahl zu ändern.
+
+## Decklisten und Botwechsel
+
+Wähle unter **Format** zwischen **Edison** und **Tengu**. Beide Formate speichern ihre Deckauswahl und Protokolle getrennt. **Liste** zeigt die Karten der jeweiligen Stufe-3-Liste mit Stückzahlen. Du kannst nach englischem Kartennamen oder Kartennummer suchen. **Deckliste kopieren** übernimmt auch bei aktiver Suche das vollständige Deck.
+
+**Zufallsbot starten** zieht einmal aus den angehakten Decks. Solange der Bot läuft, gelten die Häkchen für den **nächsten Bot**. Unten steht das beim Start gezogene Deck, sofern du den Gegner einblendest. Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen frischen **AI_Custom**-Platz anlegen und den Zufallsbot erneut starten.
 
 ## Tengu · 34 Decks
 
@@ -12,7 +16,7 @@ Zehn Competitive-Decks sind in Feinabstimmung. Zehn Rogue-, zehn Casual- und vie
 
 Wähle **Tengu** im Deckpool und markiere mindestens ein Deck. Erstelle in Omega unter **Local → Host** einen Raum mit **TenguPlant**, **Master Rule 2**, **Single**, 8.000 LP und fünf Startkarten. Füge über **AI_Custom → Add Bot** einen Platz hinzu. Klicke im Deckpool auf **Zufallsbot starten** und nach dem Verbinden in Omega auf **Ready Up**.
 
-Prüfe die Raumeinstellungen selbst. Der Bot kann sie nicht vollständig erkennen. Die KI wird weiter abgestimmt. In einzelnen Omega-Partien griff ein anderes Monster an als von der KI ausgewählt. Auch der Kontrollwechsel eines Monsters ist noch nicht abschließend geprüft.
+Bei einem abweichenden Deckcode oder unerwarteten eigenen Karten bei der ersten Beobachtung in Zug 1 zeigt der Deckpool eine Warnung. Damit lässt sich nicht jede Abweichung im Duell erkennen. Prüfe die Raumeinstellungen selbst. Der Bot kann sie nicht vollständig erkennen. Die KI wird weiter abgestimmt. In einzelnen Omega-Partien griff ein anderes Monster an als von der KI ausgewählt. Auch der Kontrollwechsel eines Monsters ist noch nicht abschließend geprüft.
 
 ## Edison · 59 Decks
 
