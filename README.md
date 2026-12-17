@@ -1,8 +1,8 @@
-# Edison Deckpool
+# DuelLab for YGO Omega
 
-Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
+Trainiere in YGO Omega gegen lokale Bots für Edison und Tengu oder baue eigene Tengu-Decks. DuelLab läuft unter Windows x64. Über **Hell** und **Dunkel** oben rechts wechselst du den Farbmodus.
 
-> **Version 1.5.8** · Auf Stufe 3 sparen die Tengu-Bots Fallen für spätere Angriffe auf, setzen bei drohender Niederlage gezielt Monster zur Verteidigung und erkennen weitere Chancen auf einen direkten Sieg.
+**[Windows-Installer herunterladen](https://github.com/ImBesch/edison-omega-releases/releases/latest/download/DuelLab-Setup-x64.exe)** · [Versionshinweise und SHA256SUMS.txt](https://github.com/ImBesch/edison-omega-releases/releases/latest)
 
 ## Decklisten und Botwechsel
 
@@ -16,11 +16,25 @@ Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen
 
 ## Tengu · 34 Decks
 
-Alle 34 Decks nutzen die gemeinsame Zugbewertung. Die zehn Competitive-Decks sind in Feinabstimmung. Die deckeigenen Strategien der zehn Rogue-, zehn Casual- und vier Custom-Decks sind auf dem Basisstand.
+Auf **Stufe 3** berücksichtigt der Bot bereits gewählte Ziele und Antworten in einer Kette. Er kann etwa eine zweite Bodenlose Fallgrube für später aufheben oder Effektverschleierin bei einer wenig hilfreichen Annullierung behalten. Bei feldweiten Effekten wie Dark Hole wägt er die Verluste beider Seiten ab. Die Änderungen wurden in nachgestellten Situationen und im Simulator verglichen. Einzelne Entscheidungen können weiterhin fehlschlagen. Die Ergebnisse erlauben keine verlässliche Aussage über die Stärke gegen menschliche Gegner. Stufen 1 und 2 sowie die Decklisten bleiben unverändert.
 
 Wähle **Tengu** im Deckpool und markiere mindestens ein Deck. Erstelle in Omega unter **Local → Host** einen Raum mit **TenguPlant**, **Master Rule 2**, **Single**, 8.000 LP und fünf Startkarten. Füge über **AI_Custom → Add Bot** einen Platz hinzu. Klicke im Deckpool auf **Zufallsbot starten** und nach dem Verbinden in Omega auf **Ready Up**.
 
-Bei einem abweichenden Deckcode oder unerwarteten eigenen Karten bei der ersten Beobachtung in Zug 1 zeigt der Deckpool eine Warnung. Damit lässt sich nicht jede Abweichung im Duell erkennen. Prüfe die Raumeinstellungen selbst. Der Bot kann sie nicht vollständig erkennen. Die KI wird weiter abgestimmt. In einzelnen Omega-Partien griff ein anderes Monster an als von der KI ausgewählt. Auch der Kontrollwechsel eines Monsters ist noch nicht abschließend geprüft.
+Bei einem abweichenden Deckcode oder unerwarteten eigenen Karten bei der ersten Beobachtung in Zug 1 zeigt der Deckpool eine Warnung. Damit lässt sich nicht jede Abweichung im Duell erkennen. Prüfe die Raumeinstellungen selbst. Der Bot kann sie nicht vollständig erkennen.
+
+## Eigene Tengu-Decks bearbeiten
+
+Öffne **Meine Decks** und wähle eine Vorlage, ein leeres Deck oder eine lesbare CSV-Sicherung unter **Omega-Decks**. Die jüngste Sicherung kann Änderungen aus Omega verzögert enthalten. Über **Code einfügen** oder **CSV öffnen** kannst du einen Export direkt übernehmen. Den Sicherungsordner kannst du unter ⚙ ändern.
+
+**Als Kopie bearbeiten** legt einen lokalen Entwurf an. Die Quelle bleibt erhalten. DuelLab sichert den Entwurf automatisch. **Speichern** übernimmt deine Änderungen, **Speichern unter** legt eine weitere Variante an.
+
+Durchsuche 4.590 Karten auf Deutsch oder Englisch, markiere Favoriten und speichere Suchfilter. Linksklick fügt eine Kopie hinzu, Umschalt + Klick auf einen Treffer legt sie ins Side Deck. Rechtsklick im Deck entfernt eine Kopie. Ziehe Karten zum Verschieben und aktiviere **Kompakt**, um gleiche Karten mit ihrer Stückzahl anzuzeigen.
+
+Der Editor prüft die Grenzen für Main, Extra und Side. Du kannst auch unvollständige Decks speichern. **Freier Modus** erlaubt nach einer Warnung den Export bei Regelverstößen. Fünf Karten mit ungeklärter historischer Omega-Fassung tragen einen Prüfhinweis. Bei 95 Karten erscheint der Effekttext auf Englisch.
+
+Wähle **Für Omega kopieren** und danach **Import** im Omega-Deckmanager. Über den Pfeil daneben erhältst du auch eine Omega-CSV mit Name und Tags, eine YDK-Datei oder eine Textliste. Omega fasst Main und Extra im Deckcode zusammen. Ist die Zuordnung wegen unbekannter IDs unklar, verwende YDK oder die Textliste. Ob ein Deck zum Duell zugelassen wird, entscheidet Omega.
+
+Der Editor liest bevorzugt die quadratischen Motive aus deiner lokalen Omega-Installation und ergänzt eigene Kartenrahmen. Die Quelldateien bleiben unverändert. Unter ⚙ kannst du den Installationspfad auswählen und das Online-Nachladen sperren. Für fehlende Motive bleibt der JPG-Cache mit optionalem Nachladen über YGOPRODeck verfügbar. Dabei wird die Deckliste nicht übermittelt. Kartenbilder können jünger sein als die historischen Effekttexte.
 
 ## Edison · 59 Decks
 
@@ -31,12 +45,10 @@ Bei einem abweichenden Deckcode oder unerwarteten eigenen Karten bei der ersten 
 | Casual | 24 | Auf Fortgeschritten mit Kombos spielt jedes Deck mit einer eigenen Strategie. Die geprüften Kartentausche sind automatisch aktiv. |
 | Custom | 4 | Gadgets, Stun, Blackwing und Lightsworn haben eigene, separat optimierte Strategien. Die neue Tiefensuche ist auf Competitive beschränkt. |
 
-**[Aktuellen Windows-Installer herunterladen](https://github.com/ImBesch/edison-omega-releases/releases/latest/download/Edison-Deckpool-Setup-x64.exe)** · [Versionshinweise und SHA256SUMS.txt](https://github.com/ImBesch/edison-omega-releases/releases/latest)
-
 ## Erste Edison-Partie
 
-1. Installiere YGO Omega separat. Öffne anschließend **Edison-Deckpool-Setup-x64.exe**. Die benötigte .NET-Desktop-Laufzeit ist enthalten.
-2. Starte **Edison Deckpool** im Startmenü. Die elf Competitive-Decks sind vorausgewählt. Klicke einzelne Decks oder ganze Gruppen an. Die Auswahl wird lokal gespeichert.
+1. Installiere YGO Omega separat. Öffne anschließend **DuelLab-Setup-x64.exe**. Die benötigte .NET-Desktop-Laufzeit ist enthalten.
+2. Starte **DuelLab for YGO Omega** im Startmenü. Die elf Competitive-Decks sind vorausgewählt. Klicke einzelne Decks oder ganze Gruppen an. Die Auswahl wird lokal gespeichert.
 3. Richte in Omega unter **Local → Host** ein Edison-Duell mit Master Rule 1 und Single ein. Wähle dein Deck und füge über **AI_Custom → Add Bot** einen Platz hinzu.
 4. Klicke im Deckpool auf **Zufallsbot starten**. Sobald **Verbunden** erscheint, wähle in Omega **Ready Up**. Lass das Fenster während des Duells geöffnet.
 
@@ -56,10 +68,14 @@ Ab Version 1.1.0 prüft die App beim Start im Hintergrund die neueste stabile Ve
 
 Bei älteren Versionen installiere das aktuelle Setup einmal manuell über die bestehende Installation. Deine Deckauswahl bleibt erhalten.
 
+Wenn du bereits Edison Deckpool verwendest, findet dessen Updateprüfung den Installer weiterhin unter dem bisherigen Dateinamen. Das Setup aktualisiert deine vorhandene Installation.
+
+Beim ersten Start als DuelLab werden die Daten aus den beiden bisherigen lokalen Anwendungsordnern nach `%LOCALAPPDATA%\DuelLab for YGO Omega` übernommen. Dazu gehören auch Builder-Daten und Updates. Bei gleichnamigen Dateien bleibt die vorhandene Zieldatei aktiv. Die zusätzliche Version liegt unter **Migrationskonflikte aus …** im neuen Datenordner.
+
 Das Setup ist nicht mit einem Windows-Publisherzertifikat signiert. Zum manuellen Vergleich mit **SHA256SUMS.txt** kannst du im Downloadordner PowerShell verwenden.
 
 ```powershell
-Get-FileHash .\Edison-Deckpool-Setup-x64.exe -Algorithm SHA256
+Get-FileHash .\DuelLab-Setup-x64.exe -Algorithm SHA256
 ```
 
 Dieses Projekt ist ein unabhängiges Hilfsprogramm. YGO Omega ist separat erhältlich.
