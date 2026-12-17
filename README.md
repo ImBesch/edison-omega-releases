@@ -2,13 +2,17 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.5.1** · Über **Liste** kannst du jedes der 93 Botdecks ansehen, ohne die Auswahl zu ändern.
+> **Version 1.5.2** · Wenn du vor dem Duell das gezogene Deck abwählst, lost der Deckpool neu.
 
 ## Decklisten und Botwechsel
 
 Wähle unter **Format** zwischen **Edison** und **Tengu**. Beide Formate speichern ihre Deckauswahl und Protokolle getrennt. **Liste** zeigt die Karten der jeweiligen Stufe-3-Liste mit Stückzahlen. Du kannst nach englischem Kartennamen oder Kartennummer suchen. **Deckliste kopieren** übernimmt auch bei aktiver Suche das vollständige Deck.
 
-**Zufallsbot starten** zieht einmal aus den angehakten Decks. Solange der Bot läuft, gelten die Häkchen für den **nächsten Bot**. Unten steht das beim Start gezogene Deck, sofern du den Gegner einblendest. Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen frischen **AI_Custom**-Platz anlegen und den Zufallsbot erneut starten.
+**Zufallsbot starten** zieht aus den angehakten Decks. Wählst du das gezogene Deck vor dem Duell ab, lost der Deckpool automatisch aus den verbleibenden Decks neu. Bei leerem Pool wähle erst wieder ein Deck aus. Änderungen an anderen Decks lassen die aktuelle Ziehung bestehen.
+
+Warte mit **Ready Up** auf **Verbunden**. Falls Omega den Wechsel am bestehenden Platz ablehnt, entferne auf den Hinweis hin den **AI_Custom**-Platz und füge ihn neu hinzu. Die neue Ziehung bleibt vorgemerkt. Ab der ersten Spielabfrage, etwa der Startspielerwahl, ist der Gegner für das Duell festgelegt. Dann gelten die Häkchen für den nächsten Botstart.
+
+Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen frischen **AI_Custom**-Platz anlegen und den Zufallsbot erneut starten.
 
 ## Tengu · 34 Decks
 
