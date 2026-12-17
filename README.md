@@ -2,7 +2,7 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.5.3** · Alle 34 Tengu-Decks auf Stufe 3 wägen Angriffe, weitere Beschwörungen und Reserven für den nächsten Zug ab.
+> **Version 1.5.4** · Alle 34 Tengu-Decks auf Stufe 3 berücksichtigen in ausgewählten Situationen mögliche Antworten des Gegners und den nächsten eigenen Zug.
 
 ## Decklisten und Botwechsel
 
