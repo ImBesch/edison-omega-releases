@@ -2,7 +2,7 @@
 
 Lokaler KI-Gegner für YGO Omega unter Windows x64. Stelle deinen eigenen Zufallspool zusammen.
 
-> **Version 1.5.6** · Alle 34 Tengu-Decks auf Stufe 3 können mehrere Zugfolgen vergleichen. Dabei berücksichtigen sie, wie sie nach einer Unterbrechung oder einem Gegenangriff weiterspielen können.
+> **Version 1.5.7** · Alle 34 Tengu-Decks auf Stufe 3 prüfen jetzt für ihren eigenen Spielplan, welche Karten sie nach einer Unterbrechung noch zusammen einsetzen können.
 
 ## Decklisten und Botwechsel
 
