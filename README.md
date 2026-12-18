@@ -40,6 +40,16 @@ Unter **⚙ → Kartendetails** wählst du bei **Kartendesign** zwischen S10 (St
 
 Der Editor verwendet bevorzugt Motive und Rahmen aus deiner lokalen Omega-Installation. Symbole stammen aus den Omega-Ressourcen. DuelLab setzt Titel und Texte auf die Karte. Die Quelldateien bleiben unverändert. Fehlen Rahmendaten, erscheint eine vereinfachte Karte. Für fehlende Motive stehen der JPG-Cache und das optionale Nachladen über YGOPRODeck zur Verfügung. Die Deckliste wird dabei nicht übermittelt. Kartenbilder können jünger sein als die historischen Effekttexte. Unter ⚙ kannst du den Omega-Pfad auswählen und das Online-Nachladen sperren.
 
+## Deckbuilder und Ansicht anpassen
+
+Die Kartensuche zeigt alle Treffer beim Scrollen. Stelle die Kartengröße in Suche und Deck getrennt mit den Reglern oder Strg + Mausrad ein. Ziehe die Trennleisten, um die Bereiche anzupassen. DuelLab merkt sich die Größen und Breiten. Lange Effekte scrollst du direkt im Kartentext. Mit Mittelklick oder **Fixieren** hältst du eine Vorschau fest.
+
+Mit **Sortieren** ordnest du Main, Extra und Side getrennt nach Kartenart, nach Stufe bzw. Rang oder alphabetisch. Strg+Z macht den Schritt rückgängig. **Statistik** zeigt Kartenarten, Stufen und Xyz-Ränge für einzelne Bereiche oder das ganze Deck. **Testhand** zieht fünf oder sechs Karten aus dem Main Deck. **Neu ziehen** verwendet wieder das vollständige Main Deck. In schmalen Fenstern liegen die drei Aktionen unter **Werkzeuge**.
+
+Unter **⚙ → Deckbuilder** kannst du die Kartengröße im Deck automatisch anpassen lassen. Die Automatik ist zunächst aus. Bei wenig Platz kannst du weiter scrollen. Beim Ausschalten kehrt die manuelle Größe zurück. **Layout zurücksetzen** stellt Standardbreiten und Kartengrößen wieder her und schaltet die Automatik aus.
+
+Unter Windows 11 passt sich die Titelleiste dem hellen oder dunklen DuelLab-Farbmodus an.
+
 ## Edison · 59 Decks
 
 | Gruppe | Decks | Stand der KI |
@@ -69,6 +79,8 @@ Mit **Protokoll** kannst du vor dem Start die lokale Aufzeichnung einschalten. *
 ## Aktualisierungen
 
 Ab Version 1.1.0 prüft die App beim Start im Hintergrund die neueste stabile Version auf GitHub. Dafür sind weder ein Konto noch Git erforderlich. Bei einer neuen Version entscheidest du, ob das Setup heruntergeladen und geöffnet werden soll. Die App prüft die Datei anhand der von GitHub gemeldeten Größe und SHA-256-Prüfsumme. Du kannst auch links auf **Updates prüfen** klicken.
+
+Wenn DuelLab bereits läuft, beende nach dem Duell den Bot und wähle **Updates prüfen** im Training. Nach deiner Bestätigung lädt DuelLab das Update herunter, sichert den Entwurf und schließt sich für die Installation. Das Setup wartet auf das Ende der laufenden App. Falls du den Installer manuell startest, schließe DuelLab bei Aufforderung selbst.
 
 Bei älteren Versionen installiere das aktuelle Setup einmal manuell über die bestehende Installation. Deine Deckauswahl bleibt erhalten.
 
