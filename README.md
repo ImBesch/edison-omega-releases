@@ -16,7 +16,9 @@ Für eine neue Ziehung nach dem Duell den bisherigen Bot stoppen, in Omega einen
 
 ## Tengu · 34 Decks
 
-Auf **Stufe 3** berücksichtigt der Bot bereits gewählte Ziele und Antworten in einer Kette. Er kann etwa eine zweite Bodenlose Fallgrube für später aufheben oder Effektverschleierin bei einer wenig hilfreichen Annullierung behalten. Bei feldweiten Effekten wie Dark Hole wägt er die Verluste beider Seiten ab. Die Änderungen wurden in nachgestellten Situationen und im Simulator verglichen. Einzelne Entscheidungen können weiterhin fehlschlagen. Die Ergebnisse erlauben keine verlässliche Aussage über die Stärke gegen menschliche Gegner. Stufen 1 und 2 sowie die Decklisten bleiben unverändert.
+Auf **Stufe 3** plant der Bot bei geeigneten Eröffnungen mögliche Folgezüge und gegnerische Antworten voraus. Er berücksichtigt öffentlich sichtbare Karten und beobachtete Spielweisen. Unbekannte Handkarten und die künftige Ziehreihenfolge kennt er dabei nicht.
+
+Bei Fallen, Handfallen und feldweiten Effekten wägt er Ziele, Kosten und mögliche Verluste ab. Bei der Überarbeitung flossen auch gezielte Prüfungen zu Infernity, Junk Doppel und X-Saber ein. Die Änderungen wurden in nachgestellten Situationen und im Simulator geprüft. Einzelne Fehlentscheidungen bleiben möglich. Die Ergebnisse erlauben keine verlässliche Aussage über die Stärke gegen menschliche Gegner. Die Stufen 1 und 2 sowie die Decklisten bleiben unverändert.
 
 Wähle **Tengu** im Deckpool und markiere mindestens ein Deck. Erstelle in Omega unter **Local → Host** einen Raum mit **TenguPlant**, **Master Rule 2**, **Single**, 8.000 LP und fünf Startkarten. Füge über **AI_Custom → Add Bot** einen Platz hinzu. Klicke im Deckpool auf **Zufallsbot starten** und nach dem Verbinden in Omega auf **Ready Up**.
 
@@ -34,7 +36,9 @@ Der Editor prüft die Grenzen für Main, Extra und Side. Du kannst auch unvollst
 
 Wähle **Für Omega kopieren** und danach **Import** im Omega-Deckmanager. Über den Pfeil daneben erhältst du auch eine Omega-CSV mit Name und Tags, eine YDK-Datei oder eine Textliste. Omega fasst Main und Extra im Deckcode zusammen. Ist die Zuordnung wegen unbekannter IDs unklar, verwende YDK oder die Textliste. Ob ein Deck zum Duell zugelassen wird, entscheidet Omega.
 
-Der Editor liest bevorzugt die quadratischen Motive aus deiner lokalen Omega-Installation und ergänzt eigene Kartenrahmen. Die Quelldateien bleiben unverändert. Unter ⚙ kannst du den Installationspfad auswählen und das Online-Nachladen sperren. Für fehlende Motive bleibt der JPG-Cache mit optionalem Nachladen über YGOPRODeck verfügbar. Dabei wird die Deckliste nicht übermittelt. Kartenbilder können jünger sein als die historischen Effekttexte.
+Unter **⚙ → Kartendetails** wählst du bei **Kartendesign** zwischen S10 (Standard), S11 und Anime. S10 orientiert sich am klassischen Kartenrahmen. S11 zeigt ein größeres Motiv. Die Auswahl bleibt gespeichert. Anime zeigt keine Namen oder Effekttexte auf der Karte. Die Details erscheinen separat.
+
+Der Editor verwendet bevorzugt Motive und Rahmen aus deiner lokalen Omega-Installation. Symbole stammen aus den Omega-Ressourcen. DuelLab setzt Titel und Texte auf die Karte. Die Quelldateien bleiben unverändert. Fehlen Rahmendaten, erscheint eine vereinfachte Karte. Für fehlende Motive stehen der JPG-Cache und das optionale Nachladen über YGOPRODeck zur Verfügung. Die Deckliste wird dabei nicht übermittelt. Kartenbilder können jünger sein als die historischen Effekttexte. Unter ⚙ kannst du den Omega-Pfad auswählen und das Online-Nachladen sperren.
 
 ## Edison · 59 Decks
 
